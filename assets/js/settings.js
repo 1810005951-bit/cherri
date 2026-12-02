@@ -121,7 +121,7 @@ function cloakMe(o) {
             break;
         case "none":
             tabIcon.href = "/assets/img/fav.png";
-            document.title = "cherri";
+            document.title = "GameVerse";
             localStorage.setItem("cherri_cloakIcon", tabIcon.href);
             localStorage.setItem("cherri_cloakTitle", document.title);
             break;

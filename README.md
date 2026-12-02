@@ -1,11 +1,11 @@
-<h1 align="center">Cherri</h1>
+<h1 align="center">GameVerse</h1>
 
 <p align="center">
   <img alt="image" src="https://github.com/user-attachments/assets/d0532d69-892b-4b08-ae29-f2191295fbf7" />
 </p>
 
 <p align="center">
-  A UBG project built to be clean, simple, and easy to use. With over 700 games sourced from two different stores, 40 apps, a fast and powerful browser, extensive customization options, and much more, this is easily one of the best unblocked websites.
+  A fork of Cherri rebranded as GameVerse. It preserves the original project's games, apps, browser, customization options, and other features. Original project and code are credited to x8r and the Cherri Team.
 </p>
  
 <hr>
@@ -27,29 +27,28 @@ Follow the steps below to deploy.
 
 ### Method 1: Deploy Buttons
 
-[![Deploy to Heroku](https://binbashbanana.github.io/deploy-buttons/buttons/remade/heroku.svg)](https://heroku.com/deploy/?template=https://github.com/x8rr/cherri)
+[![Deploy to Heroku](https://binbashbanana.github.io/deploy-buttons/buttons/remade/heroku.svg)](https://heroku.com/deploy/?template=https://github.com/1810005951-bit/cherri)
 [![Run on Replit](https://binbashbanana.github.io/deploy-buttons/buttons/remade/replit.svg)](https://replit.com/github/x8rr/cherri)
 [![Remix on Glitch](https://binbashbanana.github.io/deploy-buttons/buttons/remade/glitch.svg)](https://glitch.com/edit/#!/import/github/x8rr/cherri)
-[![Deploy to Amplify Console](https://binbashbanana.github.io/deploy-buttons/buttons/remade/amplifyconsole.svg)](https://console.aws.amazon.com/amplify/home#/deploy?repo=https://github.com/x8rr/cherri)
-[![Run on Google Cloud](https://binbashbanana.github.io/deploy-buttons/buttons/remade/googlecloud.svg)](https://deploy.cloud.run/?git_repo=https://github.com/x8rr/cherri)
-[![Deploy to Oracle Cloud](https://binbashbanana.github.io/deploy-buttons/buttons/remade/oraclecloud.svg)](https://cloud.oracle.com/resourcemanager/stacks/create?zipUrl=https://github.com/x8rr/cherri/archive/refs/heads/main.zip)
-[![Deploy on Railway](https://binbashbanana.github.io/deploy-buttons/buttons/remade/railway.svg)](https://railway.app/new/template?template=https://github.com/x8rr/cherri)
-[![Deploy to Vercel](https://binbashbanana.github.io/deploy-buttons/buttons/remade/vercel.svg)](https://vercel.com/new/clone?repository-url=https://github.com/x8rr/cherri)
-[![Deploy to Netlify](https://binbashbanana.github.io/deploy-buttons/buttons/remade/netlify.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/x8rr/cherri)
-[![Deploy to Koyeb](https://binbashbanana.github.io/deploy-buttons/buttons/remade/koyeb.svg)](https://app.koyeb.com/deploy?type=git&repository=github.com/x8rr/cherri&branch=Main&name=cherri)
-[![Deploy to Render](https://binbashbanana.github.io/deploy-buttons/buttons/remade/render.svg)](https://render.com/deploy?repo=https://github.com/x8rr/cherri)
+[![Deploy to Amplify Console](https://binbashbanana.github.io/deploy-buttons/buttons/remade/amplifyconsole.svg)](https://console.aws.amazon.com/amplify/home#/deploy?repo=https://github.com/1810005951-bit/cherri)
+[![Run on Google Cloud](https://binbashbanana.github.io/deploy-buttons/buttons/remade/googlecloud.svg)](https://deploy.cloud.run/?git_repo=https://github.com/1810005951-bit/cherri)
+[![Deploy to Oracle Cloud](https://binbashbanana.github.io/deploy-buttons/buttons/remade/oraclecloud.svg)](https://cloud.oracle.com/resourcemanager/stacks/create?zipUrl=https://github.com/1810005951-bit/cherri/archive/refs/heads/gameverse-rebrand.zip)
+[![Deploy on Railway](https://binbashbanana.github.io/deploy-buttons/buttons/remade/railway.svg)](https://railway.app/new/template?template=https://github.com/1810005951-bit/cherri)
+[![Deploy to Vercel](https://binbashbanana.github.io/deploy-buttons/buttons/remade/vercel.svg)](https://vercel.com/new/clone?repository-url=https://github.com/1810005951-bit/cherri)
+[![Deploy to Netlify](https://binbashbanana.github.io/deploy-buttons/buttons/remade/netlify.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/1810005951-bit/cherri)
+[![Deploy to Koyeb](https://binbashbanana.github.io/deploy-buttons/buttons/remade/koyeb.svg)](https://app.koyeb.com/deploy?type=git&repository=github.com/1810005951-bit/cherri&branch=gameverse-rebrand&name=gameverse)
+[![Deploy to Render](https://binbashbanana.github.io/deploy-buttons/buttons/remade/render.svg)](https://render.com/deploy?repo=https://github.com/1810005951-bit/cherri)
 [![Deploy to Cyclic](https://binbashbanana.github.io/deploy-buttons/buttons/remade/cyclic.svg)](https://app.cyclic.sh/api/app/deploy/x8rr/cherri)
 
 > [!IMPORTANT]
-> To deploy on Cloudflare Pages, use [this repository.](https://github.com/x8rr/cherri-cloudflare)
-> This version excludes Classplay store files due to Cloudflare’s 25 MB limit.
+> The original Cherri Cloudflare-specific mirror excludes Classplay store files to meet Cloudflare's file-size limits. It is a separate upstream project and does not contain this GameVerse fork's changes. Use one of the deployment options above for this fork, or create a separate Cloudflare-compatible build.
 
 ### Method 2: Deploying Locally
 
 Clone the repository:
 
 ```sh
-git clone https://github.com/x8rr/cherri.git
+git clone https://github.com/1810005951-bit/cherri.git
 ```
 
 Enter the directory:
@@ -111,7 +110,7 @@ To remain compliant, it is recommended that you include a notice like this:
 
 ## FORK NOTICE
 
-This repository was derived from [x8rr/cherri](https://github.com/x8rr/cherri). All original code was written by the project owner (x8rr). The following changes have been made to this fork:
+This repository was derived from [x8rr/cherri](https://github.com/1810005951-bit/cherri). All original code was written by the project owner (x8rr). The following changes have been made to this fork:
 
 * Change 1
 * Change 2
@@ -119,3 +118,16 @@ This repository was derived from [x8rr/cherri](https://github.com/x8rr/cherri). 
 
 ---
  
+
+
+---
+
+## FORK NOTICE
+
+This repository is a fork of [x8rr/cherri](https://github.com/1810005951-bit/cherri). All original code and project work remain credited to x8r and the Cherri Team. The following changes have been made in this fork:
+
+* Rebranded the main interface and supporting pages as GameVerse (page titles, home heading, and selected interface messages).
+* Preserved the original project structure, features, assets, and AGPL-3.0 license.
+* Updated the fork's deployment buttons to point to this GameVerse repository.
+
+Original project: https://github.com/x8rr/cherri
