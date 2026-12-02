@@ -119,3 +119,15 @@ This repository was derived from [x8rr/cherri](https://github.com/x8rr/cherri). 
 
 ---
  
+
+
+---
+
+## FORK NOTICE
+
+This repository is a fork of [x8rr/cherri](https://github.com/x8rr/cherri). All original code and project work remain credited to x8r and the Cherri Team. The following changes have been made in this fork:
+
+* Rebranded the main Cherri interface as GameVerse (page title, home heading, and selected interface messages).
+* Preserved the original project structure, features, assets, and AGPL-3.0 license.
+
+Original project: https://github.com/x8rr/cherri
