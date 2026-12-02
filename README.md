@@ -1,133 +1,53 @@
 <h1 align="center">GameVerse</h1>
 
 <p align="center">
-  <img alt="image" src="https://github.com/user-attachments/assets/d0532d69-892b-4b08-ae29-f2191295fbf7" />
+  <img alt="GameVerse preview" src="https://github.com/user-attachments/assets/d0532d69-892b-4b08-ae29-f2191295fbf7" />
 </p>
 
 <p align="center">
-  A fork of Cherri rebranded as GameVerse. It preserves the original project's games, apps, browser, customization options, and other features. Original project and code are credited to x8r and the Cherri Team.
+  GameVerse is a rebranded fork of Cherri. The original project and code are credited to x8r and the Cherri Team.
 </p>
- 
-<hr>
 
-## Roadmap
+## About
 
-* [x] Games
-* [x] Apps
-* [x] Proxy
-* [x] Movies
-* [x] Chatroom
-* [x] Game overlay
+This fork keeps the upstream Cherri layout and project structure while rebranding the interface as GameVerse. The original AGPL-3.0 license and attribution must remain intact.
 
-## Deployment
+## Before deploying
 
-Cherri is deployable to remotely any hosting service, and even locally deployable.
+**This repository is not a one-click static-site deployment yet.** It contains a large number of files and includes features that depend on external services and compatible server/proxy infrastructure. A basic static host may display the interface, but that does not mean every embedded service or feature will work.
 
-Follow the steps below to deploy.
+- Do not use the old classroom-lookalike `start.html` as a public landing page.
+- Do not assume GitHub Pages or another static host can run server-side services.
+- Review and configure any external service endpoints before publishing.
+- Test the deployed site on the actual hosting provider before sharing it.
+- Keep secrets, private tokens, and personal account data out of committed files.
 
-### Method 1: Deploy Buttons
+## Deployment status
 
-[![Deploy to Heroku](https://binbashbanana.github.io/deploy-buttons/buttons/remade/heroku.svg)](https://heroku.com/deploy/?template=https://github.com/1810005951-bit/cherri)
-[![Run on Replit](https://binbashbanana.github.io/deploy-buttons/buttons/remade/replit.svg)](https://replit.com/github/x8rr/cherri)
-[![Remix on Glitch](https://binbashbanana.github.io/deploy-buttons/buttons/remade/glitch.svg)](https://glitch.com/edit/#!/import/github/x8rr/cherri)
-[![Deploy to Amplify Console](https://binbashbanana.github.io/deploy-buttons/buttons/remade/amplifyconsole.svg)](https://console.aws.amazon.com/amplify/home#/deploy?repo=https://github.com/1810005951-bit/cherri)
-[![Run on Google Cloud](https://binbashbanana.github.io/deploy-buttons/buttons/remade/googlecloud.svg)](https://deploy.cloud.run/?git_repo=https://github.com/1810005951-bit/cherri)
-[![Deploy to Oracle Cloud](https://binbashbanana.github.io/deploy-buttons/buttons/remade/oraclecloud.svg)](https://cloud.oracle.com/resourcemanager/stacks/create?zipUrl=https://github.com/1810005951-bit/cherri/archive/refs/heads/gameverse-rebrand.zip)
-[![Deploy on Railway](https://binbashbanana.github.io/deploy-buttons/buttons/remade/railway.svg)](https://railway.app/new/template?template=https://github.com/1810005951-bit/cherri)
-[![Deploy to Vercel](https://binbashbanana.github.io/deploy-buttons/buttons/remade/vercel.svg)](https://vercel.com/new/clone?repository-url=https://github.com/1810005951-bit/cherri)
-[![Deploy to Netlify](https://binbashbanana.github.io/deploy-buttons/buttons/remade/netlify.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/1810005951-bit/cherri)
-[![Deploy to Koyeb](https://binbashbanana.github.io/deploy-buttons/buttons/remade/koyeb.svg)](https://app.koyeb.com/deploy?type=git&repository=github.com/1810005951-bit/cherri&branch=gameverse-rebrand&name=gameverse)
-[![Deploy to Render](https://binbashbanana.github.io/deploy-buttons/buttons/remade/render.svg)](https://render.com/deploy?repo=https://github.com/1810005951-bit/cherri)
-[![Deploy to Cyclic](https://binbashbanana.github.io/deploy-buttons/buttons/remade/cyclic.svg)](https://app.cyclic.sh/api/app/deploy/x8rr/cherri)
+The GameVerse rebrand is committed to the `main` branch. Hosting has not been connected or authorized from this repository, so no public deployment URL is available yet. A hosting provider account must be connected and its deployment permissions approved by the repository owner.
 
-> [!IMPORTANT]
-> The original Cherri Cloudflare-specific mirror excludes Classplay store files to meet Cloudflare's file-size limits. It is a separate upstream project and does not contain this GameVerse fork's changes. Use one of the deployment options above for this fork, or create a separate Cloudflare-compatible build.
+For a deployment that only serves ordinary static pages, first create a separate, reviewed static build that excludes server-dependent functionality. Do not deploy the full repository to a static host and expect all features to work.
 
-### Method 2: Deploying Locally
+## Local development
 
 Clone the repository:
 
 ```sh
 git clone https://github.com/1810005951-bit/cherri.git
-```
-
-Enter the directory:
-
-```sh
 cd cherri
 ```
 
-Run a local development server:
+Run a basic local server from the repository directory:
 
 ```sh
-python3 -m http.server        # simple Python HTTP server
-netlify dev                   # emulate a Netlify production environment
+python3 -m http.server 8000
 ```
 
-### Method 3: Deploying to Firebase
+Then open `http://localhost:8000`. This serves files only; it does not provide any external backend or proxy services.
 
-Ensure you have a Firebase account and a project ready.
+## Original project and license
 
-Install the Firebase CLI:
+- Original project: https://github.com/x8rr/cherri
+- License: AGPL-3.0 (see the repository's LICENSE file)
 
-```sh
-npm i -g firebase-tools
-```
-
-Initialize a hosting project:
-
-```sh
-firebase init hosting
-```
-
-Follow the CLI steps, then deploy.
-
----
-
-## If You Fork This Project
-
-Please consider starring the repository.
-
-You must **not**:
-
-* Modify the AGPL license
-* Claim this code as your own
-* Fail to provide proper credit
-* Use this code in your website without attribution
-* Detach from the fork network without giving credit
-* Violate the license in any way
-* Steal the code or redistribute it without acknowledgment
-
-You *may*:
-
-* Deploy it without any modifications
-* Deploy it with modifications (as long as credit and a changelog are included)
-* Perform other allowed actions as defined by the license
-
-To remain compliant, it is recommended that you include a notice like this:
-
----
-
-## FORK NOTICE
-
-This repository was derived from [x8rr/cherri](https://github.com/1810005951-bit/cherri). All original code was written by the project owner (x8rr). The following changes have been made to this fork:
-
-* Change 1
-* Change 2
-* Change 3
-
----
- 
-
-
----
-
-## FORK NOTICE
-
-This repository is a fork of [x8rr/cherri](https://github.com/1810005951-bit/cherri). All original code and project work remain credited to x8r and the Cherri Team. The following changes have been made in this fork:
-
-* Rebranded the main interface and supporting pages as GameVerse (page titles, home heading, and selected interface messages).
-* Preserved the original project structure, features, assets, and AGPL-3.0 license.
-* Updated the fork's deployment buttons to point to this GameVerse repository.
-
-Original project: https://github.com/x8rr/cherri
+This repository is a fork. Original code and project work remain credited to x8r and the Cherri Team. GameVerse changes are limited to the rebranding and supporting documentation unless explicitly noted in the commit history.
