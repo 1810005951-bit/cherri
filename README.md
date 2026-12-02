@@ -41,8 +41,7 @@ Follow the steps below to deploy.
 [![Deploy to Cyclic](https://binbashbanana.github.io/deploy-buttons/buttons/remade/cyclic.svg)](https://app.cyclic.sh/api/app/deploy/x8rr/cherri)
 
 > [!IMPORTANT]
-> To deploy on Cloudflare Pages, use [this repository.](https://github.com/x8rr/cherri-cloudflare)
-> This version excludes Classplay store files due to Cloudflare’s 25 MB limit.
+> The original Cherri Cloudflare-specific mirror excludes Classplay store files to meet Cloudflare's file-size limits. It is a separate upstream project and does not contain this GameVerse fork's changes. Use one of the deployment options above for this fork, or create a separate Cloudflare-compatible build.
 
 ### Method 2: Deploying Locally
 
